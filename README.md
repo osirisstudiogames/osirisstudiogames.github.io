@@ -10,6 +10,7 @@ GitHub Pages site for oSiRiS Studio — support, privacy policy, and terms of se
   - `support.html` — support center, account/data deletion instructions
   - `privacy.html` — Privacy Policy
   - `terms.html` — Terms & Conditions
+- `nutricart/` — pages for **NutriCart** (mobile app), plus `join/` (group-invite App Link fallback)
 - `vektra/` — pages for **Vektra** (Discord bot)
   - `support.html` — support center, data deletion instructions
   - `privacy.html` — Privacy Policy

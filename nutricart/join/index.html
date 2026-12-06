@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Join a group - NutriCart</title>
+    <link rel="icon" type="image/png" href="../favicon.png">
+    <link rel="apple-touch-icon" href="../favicon.png">
+    <meta name="theme-color" content="#1a73e8">
+    <meta name="description" content="You have been invited to a NutriCart shared shopping group.">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Join a group - NutriCart">
+    <meta property="og:description" content="You have been invited to a NutriCart shared shopping group.">
+    <meta property="og:url" content="https://osirisstudiogames.github.io/nutricart/join/">
+    <meta property="og:image" content="https://osirisstudiogames.github.io/nutricart/favicon.png">
+    <meta name="twitter:card" content="summary">
+    <style>
+        body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; line-height: 1.6; color: #333; max-width: 800px; margin: 0 auto; padding: 40px 20px; }
+        h1 { color: #1a73e8; border-bottom: 2px solid #eee; padding-bottom: 10px; }
+        .card { background: #f8f9fa; border: 1px solid #e0e0e0; border-radius: 12px; padding: 25px; margin: 20px 0; border-left: 6px solid #1a73e8; }
+        .code { font-size: 2em; font-weight: 800; letter-spacing: 0.2em; color: #111; margin: 10px 0; }
+        .button { display: inline-block; background: #1a73e8; color: #fff; padding: 12px 22px; border-radius: 8px; font-weight: 600; margin-top: 10px; }
+        .button:hover { text-decoration: none; background: #1666d0; }
+        .links { margin-top: 40px; font-size: 0.9em; color: #666; }
+        a { color: #1a73e8; text-decoration: none; }
+        a:hover { text-decoration: underline; }
+    </style>
+</head>
+<body>
+    <h1>NutriCart</h1>
+    <p>You have been invited to join a <strong>NutriCart</strong> group to share a shopping list.</p>
+
+    <div class="card">
+        <h2>If you already have NutriCart</h2>
+        <p>Open this link again from the message you received: Android opens the app directly with the invite loaded. You can also type the invite code in <em>Grupo &gt; Pedir entrar en un grupo</em>:</p>
+        <div class="code" id="code">------</div>
+        <p><small>An administrator of the group will still have to accept your request.</small></p>
+    </div>
+
+    <div class="card">
+        <h2>If you do not have it yet</h2>
+        <p>Install NutriCart from Google Play, sign in with Google, and then open this link again (or enter the code above).</p>
+        <a class="button" href="https://play.google.com/store/apps/details?id=com.osirisstudio.nutricart">Get it on Google Play</a>
+    </div>
+
+    <div class="links">
+        <p>
+            <a href="../privacy.html">Privacy Policy</a> |
+            <a href="../terms.html">Terms &amp; Conditions</a> |
+            <a href="../support.html">Support</a> |
+            <a href="../../index.html">oSiRiS Studio</a>
+        </p>
+    </div>
+
+    <script>
+        // Show the code from ?code=XXXXXX (letters and digits only, so nothing else is ever rendered).
+        var code = (new URLSearchParams(location.search).get("code") || "").toUpperCase().replace(/[^A-Z0-9]/g, "").slice(0, 8);
+        if (code) document.getElementById("code").textContent = code;
+    </script>
+</body>
+</html>

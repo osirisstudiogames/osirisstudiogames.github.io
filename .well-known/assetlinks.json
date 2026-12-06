@@ -8,5 +8,17 @@
         "AE:BA:7F:C7:B5:49:E0:EE:26:37:D4:F0:8F:F4:40:33:B7:4B:97:17:42:26:5D:BA:55:21:23:37:E7:70:37:6A"
       ]
     }
+  },
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.osirisstudio.nutricart",
+      "sha256_cert_fingerprints": [
+        "7F:5F:62:74:6F:BB:15:2C:AB:4F:EB:34:C9:7C:9B:AA:82:50:31:61:F5:1B:87:7F:03:2A:F2:E6:5E:FB:61:DF",
+        "B9:96:43:BE:4D:9E:8C:46:F2:4D:BB:6D:E0:24:E8:DE:2F:1A:62:30:44:A8:7D:8A:2F:80:54:8D:F2:31:B0:F7",
+        "5D:37:06:0F:A9:65:D2:05:7C:A3:A9:8F:A4:96:8F:B8:70:B9:96:4F:F7:CD:E6:6A:28:4A:1B:21:1F:89:0A:69"
+      ]
+    }
   }
 ]
