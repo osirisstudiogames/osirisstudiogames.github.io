@@ -32,9 +32,9 @@
 
     <div class="card">
         <h2>If you already have NutriCart</h2>
-        <p>Open this link again from the message you received: Android opens the app directly with the invite loaded. You can also type the invite code in <em>Grupo &gt; Pedir entrar en un grupo</em>:</p>
+        <p>Open this link again from the message you received: Android opens the app directly with the invite loaded. You can also type an invite code in <em>Grupo &gt; Pedir entrar en un grupo</em>:</p>
         <div class="code" id="code">------</div>
-        <p><small>An administrator of the group will still have to accept your request.</small></p>
+        <p id="note"><small>An administrator of the group will still have to accept your request.</small></p>
     </div>
 
     <div class="card">
@@ -56,6 +56,11 @@
         // Show the code from ?code=XXXXXX (letters and digits only, so nothing else is ever rendered).
         var code = (new URLSearchParams(location.search).get("code") || "").toUpperCase().replace(/[^A-Z0-9]/g, "").slice(0, 8);
         if (code) document.getElementById("code").textContent = code;
+        // A one-use link (?link=...) joins the group directly: there is no code to show.
+        if (new URLSearchParams(location.search).get("link")) {
+            document.getElementById("code").style.display = "none";
+            document.getElementById("note").innerHTML = "<small>This link works once and expires 7 days after it was created. Opening it in the app joins the group directly.</small>";
+        }
     </script>
 </body>
 </html>
