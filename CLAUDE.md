@@ -17,6 +17,7 @@ None. Preview changes by opening the HTML file directly in a browser (or a local
 - `sudoku/` — pages for **Sudoku Master: Classic Logic** (mobile app): `support.html`, `privacy.html`, `terms.html`.
 - `nutricart/` — pages for **NutriCart** (mobile app): `support.html`, `privacy.html`, `terms.html`, plus `join/index.html` (fallback for group-invite App Links, `/nutricart/join/?code=...`, same role as `play/`).
 - `vektra/` — pages for **Vektra** (Discord bot): `support.html`, `privacy.html`, `terms.html`.
+- `cta-optimizer/` — pages for **CTA Optimizer** (web tool for the game Crush Them All, hosted at `guille87.github.io/cta-optimizer/`): `support.html`, `privacy.html`, `terms.html`. The tool's UI is in Spanish, so these pages quote its Spanish button names with the English meaning in brackets.
 - `play/` — fallback landing page for Sudoku Master's shared-puzzle deep links (see "Android App Links" below).
 - `.well-known/assetlinks.json` — Digital Asset Links file backing the Android App Link verification for `play/` (see below).
 - `app-ads.txt` — required at the root by AdMob for the Sudoku app; do not move.
@@ -37,6 +38,7 @@ Several pages' URLs are registered in external systems and must not be moved/ren
 - `sudoku/support.html`, `sudoku/privacy.html`, `sudoku/terms.html` — linked from Google Play Console (data safety / account deletion).
 - `nutricart/support.html`, `nutricart/privacy.html`, `nutricart/terms.html` — linked from Google Play Console; `nutricart/join/` is hardcoded in NutriCart's `AndroidManifest.xml` (`pathPrefix="/nutricart/join"`) and needs its own entry in `.well-known/assetlinks.json`.
 - `vektra/support.html`, `vektra/privacy.html`, `vektra/terms.html` — linked from the Discord Developer Portal (app verification for Monetization).
+- `cta-optimizer/privacy.html`, `cta-optimizer/terms.html` — linked from the Google Auth Platform branding page (Sign in with Google for CTA Optimizer).
 - `.well-known/assetlinks.json` and `play/` — the exact paths `https://osirisstudiogames.github.io/.well-known/assetlinks.json` and `https://osirisstudiogames.github.io/play/` are hardcoded in the Sudoku Master Android app (`AndroidManifest.xml`'s App Link intent-filter and `ShareBoardImageHelper`'s share URL, in the separate `SudokuMasterClassicLogicPuzzle` repo). Moving either path breaks shared-puzzle links and App Link verification until the app is updated to match.
 
 Changing any of these paths requires updating the corresponding external console afterward.
